@@ -22,11 +22,3 @@ npm run local-deploy
 ```powershell
 npm run local-deploy -- --watch
 ```
-
-### Other Commands
-
-**Creates a .mcaddon**
-
-```powershell
-   npm run mcaddon
-```
